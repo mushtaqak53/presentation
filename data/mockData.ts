@@ -19,7 +19,7 @@ export const MOCK_TEMPLATES: PresentationData[] = [
   },
   {
     topic: "Work Environment",
-    mainTitle: "PopAi WorkHub",
+    mainTitle: "MA P AI WorkHub",
     subTitle: "Future of work",
     category: "Business&Finance",
     createdAt: "Style Template",
