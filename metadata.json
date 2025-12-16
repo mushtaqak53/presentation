@@ -1,0 +1,5 @@
+{
+  "name": "AK AI Presentation",
+  "description": "A dark-themed AI presentation generator that uses Gemini to create PowerPoint slides directly in the browser.",
+  "requestFramePermissions": []
+}
